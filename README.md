@@ -13,8 +13,8 @@ My superpower is connecting the technical details of software engineering with t
 
 ## Short-Form Developer Posts & Script
 * **[High-Hook X Posts & 30-Second Hackonomics Video Script](./short-posts-and-script.md)**
-* 
-* ## Technical Architecture & API Documentation Sample
+
+## Technical Architecture & API Documentation Sample
 * **[System Design & API Specification: API Rate Limiter & Usage Analytics Service](./api-rate-limiter-system-design.md)** *(Backend architecture, Redis/MySQL trade-offs, REST API contracts, and QA verification strategy)*
 
 ---
