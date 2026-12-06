@@ -10,7 +10,7 @@
 
 ---
 
-## Bonus: 30-Second Hackonomics Video Script
+## 30-Second Hackonomics Video Script
 
 **Title:** AI Can Write the Code. Can It Debug the Consequences?  
 **Duration:** 30 seconds | **Channel:** Hackonomics | **Format:** Fast-paced talking-head with code and interface visuals.
