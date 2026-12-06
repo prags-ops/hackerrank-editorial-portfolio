@@ -147,3 +147,10 @@ It is whether they can use that knowledge to solve a problem when the answer is 
 In an AI-assisted engineering environment, the ability to produce code matters.
 
 The judgment to know what that code should do matters even more.
+
+---
+
+## References & Further Reading
+* **Stack Overflow Developer Survey (AI & Developer Workflows):** Documents how rapidly developers have adopted AI coding tools for boilerplate generation while continuing to flag accuracy and verification as primary trust bottlenecks.
+* **GitHub Octoverse & Copilot Research:** Examines how AI-assisted code completion shifts developer effort from routine syntax writing toward code review, system integration, and problem decomposition.
+* **HackerRank Developer Skills Reports:** Highlights the ongoing shift in technical hiring away from resume pedigree and static keyword matching toward practical, real-world problem-solving assessments.
